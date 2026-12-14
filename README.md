@@ -4,6 +4,10 @@ A scenario-based survival strategy game built with React, TypeScript, and Tailwi
 
 Players must carefully select equipment for different survival scenarios while managing a limited backpack capacity. Every item has a different survival value depending on the environment, making strategic decision-making essential.
 
+## Live Demo
+
+[Play Survival Backpack](https://georgerachiotis.github.io/survival-backpack/)
+
 ## Features
 
 - Four unique survival scenarios:
